@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jumarni AI</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>"
+    />
+  </head>
+  <body>
+    <div class="app">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-header">
+          <h2>Jumarni AI</h2>
+        </div>
+        <button id="new-chat-btn" class="new-chat-btn">+ Chat Baru</button>
+        <div class="history-title">Riwayat Chat</div>
+        <div id="history-list" class="history-list"></div>
+        <div class="sidebar-footer">
+          <button id="theme-toggle" class="theme-toggle">Dark Mode</button>
+          <p class="slogan">AI Assistant</p>
+        </div>
+      </aside>
+
+      <!-- MAIN CHAT -->
+      <main class="main">
+        <div class="header">
+          <h1>Jumarni AI</h1>
+          <p class="subtitle">Tanya apa aja, siap bantu!</p>
+        </div>
+
+        <div id="chat-box" class="chat-box">
+          <div class="welcome-msg">
+            <h3>Halo! Saya Jumarni AI 👋</h3>
+            <p>Ada yang bisa saya bantu hari ini?</p>
+            <div class="suggestions">
+              <button class="suggest-btn">Jelasin AI dong</button>
+              <button class="suggest-btn">Bikinin kode HTML</button>
+              <button class="suggest-btn">Resep nasi goreng</button>
+              <button class="suggest-btn">Cara jadi produktif</button>
+            </div>
+          </div>
+        </div>
+
+        <form id="chat-form">
+          <input
+            type="text"
+            id="user-input"
+            placeholder="Tanya Jumarni apa aja..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Kirim</button>
+        </form>
+      </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
